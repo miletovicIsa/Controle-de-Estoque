@@ -49,10 +49,10 @@ int main() {
 ```
 ## 🚀 Como Executar
 
-# 1️⃣ Compile o código
+### 1️⃣ Compile o código
 gcc estoque.c -o estoque
 
-# 2️⃣ Execute o programa
+### 2️⃣ Execute o programa
 ./estoque
 
 ## 🧠 Aprendizados
